@@ -3562,6 +3562,46 @@
                 }
             }
         },
+        "gravityforms/queuemanager": {
+            "dev-master": {
+                "name": "gravityforms/queuemanager",
+                "description": "Queue Manager Add-On",
+                "version": "dev-master",
+                "type": "wpackagist-plugin",
+                "license": "GPL-2.0-or-later",
+                "support": {
+                    "docs": ""
+                },
+                "homepage": "",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://gravityapi.com/wp-content/plugins/gravitymanager/api.php?op=get_plugin&slug=gravityformsqueuemanager"
+                },
+                "require": {
+                    "arnaud-ritti/gravityforms-installer": "^1.0",
+                    "composer/installers": "^1.0 || ^2.0"
+                }
+            },
+            "0.1.0-alpha.1": {
+                "name": "gravityforms/queuemanager",
+                "description": "Queue Manager Add-On",
+                "version": "0.1.0-alpha.1",
+                "type": "wpackagist-plugin",
+                "license": "GPL-2.0-or-later",
+                "support": {
+                    "docs": ""
+                },
+                "homepage": "",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://gravityapi.com/wp-content/plugins/gravitymanager/api.php?op=get_plugin&slug=gravityformsqueuemanager"
+                },
+                "require": {
+                    "arnaud-ritti/gravityforms-installer": "^1.0",
+                    "composer/installers": "^1.0 || ^2.0"
+                }
+            }
+        },
         "gravityforms/quickemailverification": {
             "dev-master": {
                 "name": "gravityforms/quickemailverification",
