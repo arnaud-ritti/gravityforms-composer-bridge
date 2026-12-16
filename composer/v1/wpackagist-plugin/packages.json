@@ -4725,7 +4725,7 @@
         "gravityforms/testing": {
             "dev-master": {
                 "name": "gravityforms/testing",
-                "description": null,
+                "description": "testing",
                 "version": "dev-master",
                 "type": "wpackagist-plugin",
                 "license": "GPL-2.0-or-later",
@@ -4744,7 +4744,7 @@
             },
             "1.www": {
                 "name": "gravityforms/testing",
-                "description": null,
+                "description": "testing",
                 "version": "1.www",
                 "type": "wpackagist-plugin",
                 "license": "GPL-2.0-or-later",
