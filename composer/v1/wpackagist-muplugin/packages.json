@@ -4721,46 +4721,6 @@
                     "composer/installers": "^1.0 || ^2.0"
                 }
             }
-        },
-        "gravityforms/testing": {
-            "dev-master": {
-                "name": "gravityforms/testing",
-                "description": null,
-                "version": "dev-master",
-                "type": "wpackagist-muplugin",
-                "license": "GPL-2.0-or-later",
-                "support": {
-                    "docs": ""
-                },
-                "homepage": "",
-                "dist": {
-                    "type": "zip",
-                    "url": "https://gravityapi.com/wp-content/plugins/gravitymanager/api.php?op=get_plugin&slug=testing"
-                },
-                "require": {
-                    "arnaud-ritti/gravityforms-installer": "^1.0",
-                    "composer/installers": "^1.0 || ^2.0"
-                }
-            },
-            "1.www": {
-                "name": "gravityforms/testing",
-                "description": null,
-                "version": "1.www",
-                "type": "wpackagist-muplugin",
-                "license": "GPL-2.0-or-later",
-                "support": {
-                    "docs": ""
-                },
-                "homepage": "",
-                "dist": {
-                    "type": "zip",
-                    "url": "https://gravityapi.com/wp-content/plugins/gravitymanager/api.php?op=get_plugin&slug=testing"
-                },
-                "require": {
-                    "arnaud-ritti/gravityforms-installer": "^1.0",
-                    "composer/installers": "^1.0 || ^2.0"
-                }
-            }
         }
     }
 }
