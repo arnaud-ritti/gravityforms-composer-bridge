@@ -4725,7 +4725,7 @@
         "gravityforms/testing": {
             "dev-master": {
                 "name": "gravityforms/testing",
-                "description": "testing",
+                "description": "Testing",
                 "version": "dev-master",
                 "type": "wordpress-plugin",
                 "license": "GPL-2.0-or-later",
@@ -4744,7 +4744,7 @@
             },
             "1.www": {
                 "name": "gravityforms/testing",
-                "description": "testing",
+                "description": "Testing",
                 "version": "1.www",
                 "type": "wordpress-plugin",
                 "license": "GPL-2.0-or-later",
